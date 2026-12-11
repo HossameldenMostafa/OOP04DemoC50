@@ -1,0 +1,15 @@
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\bin\Debug\net9.0\Demo.exe
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\bin\Debug\net9.0\Demo.deps.json
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\bin\Debug\net9.0\Demo.runtimeconfig.json
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\bin\Debug\net9.0\Demo.dll
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\bin\Debug\net9.0\Demo.pdb
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.AssemblyInfoInputs.cache
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.AssemblyInfo.cs
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.csproj.CoreCompileInputs.cache
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.dll
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\refint\Demo.dll
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.pdb
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.genruntimeconfig.cache
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\ref\Demo.dll
+D:\Route\C50\02 OOP\Session 04\Projects\Demo\obj\Debug\net9.0\Demo.csproj.Up2Date
